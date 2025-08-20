@@ -1,4 +1,4 @@
-#Changelog Component
+# Changelog Component
 
 Completed as part of the [roadmap.sh assignment](https://roadmap.sh/projects/changelog-component).
 
