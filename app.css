@@ -10,7 +10,7 @@ section {
     justify-content: center;    /* Horizontally centers items */
 }
 
-#dates {
+#dates, #steps {
     justify-content: space-between;
 }
 
