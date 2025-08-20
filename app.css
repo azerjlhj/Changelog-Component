@@ -37,4 +37,14 @@ section {
     background-color: black;    /* Line color */
 }
 
+button {
+    border: none;
+    background-color: black;
+    color: white;
+    width: fit-content;
+    padding: 1em;
+    margin: 3em;
+    align-self: center;
+    border-radius: 1.25em;
+}
 
