@@ -1,8 +1,17 @@
+
+main {
+    display: flex;
+}
+
 section {
     display: flex;  /* Arranges elements in a row */
     flex-direction: column;
     align-items: center;    /* Vertically centers items */
     justify-content: center;    /* Horizontally centers items */
+}
+
+#dates {
+    justify-content: space-between;
 }
 
 .circle {
