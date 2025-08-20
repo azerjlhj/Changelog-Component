@@ -1,8 +1,8 @@
 section {
     display: flex;  /* Arranges elements in a row */
+    flex-direction: column;
     align-items: center;    /* Vertically centers items */
     justify-content: center;    /* Horizontally centers items */
-
 }
 
 .circle {
@@ -13,7 +13,7 @@ section {
 }
 
 .line {
-    width: 7.5em;   /* Adjust length as needed */
-    height: .25em;    /* Adjust thickness as needed */
+    width: .25em;   /* Adjust thickness as needed */
+    height: 7.5em;    /* Adjust length as needed */
     background-color: black;    /* Line color */
 }
