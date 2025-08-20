@@ -1,0 +1,19 @@
+section {
+    display: flex;  /* Arranges elements in a row */
+    align-items: center;    /* Vertically centers items */
+    justify-content: center;    /* Horizontally centers items */
+
+}
+
+.circle {
+    width: 2em;   /* Adjust size as needed */
+    height: 2em;
+    background-color: black;   /* Solid fill color */
+    border-radius: 50%;   /* Creates a perfect circle */
+}
+
+.line {
+    width: 7.5em;   /* Adjust length as needed */
+    height: .25em;    /* Adjust thickness as needed */
+    background-color: black;    /* Line color */
+}
